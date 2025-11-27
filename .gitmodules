@@ -1,0 +1,3 @@
+[submodule "src/submodules/variation-ui"]
+	path = src/submodules/variation-ui
+	url = https://github.com/hanilr/variation-ui
