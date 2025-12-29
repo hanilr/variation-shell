@@ -12,7 +12,7 @@
 #include "src/ui.h"
 
 // SUBMODULE LIBRARY
-#include "src/submodules/variation-ui/vn_ui.h"
+#include "vn-ui/vn_ui.h"
 
 #define MAX_ARGS 64 // FOR PARSE
 

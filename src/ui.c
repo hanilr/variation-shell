@@ -14,7 +14,7 @@
 // SUBMODULE LIBRARY
 #define VN_UI_IMPLEMENTATION
 #define VN_WIDGET
-#include "submodules/variation-ui/vn_ui.h"
+#include "../vn-ui/vn_ui.h"
 
 int ui_size(int* y, int* x) {
     struct winsize tui;
